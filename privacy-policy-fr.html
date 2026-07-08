@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FerryDodger — Politique de confidentialité</title>
+<style>
+ body { font-family: -apple-system, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.6; }
+ h1 { font-size: 1.8rem; } h2 { font-size: 1.2rem; margin-top: 2rem; }
+ code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; }
+ .muted { color: #64748b; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<h1>Politique de confidentialité — FerryDodger</h1>
+
+<p class="muted">Dernière mise à jour : 12 juin 2026</p>
+
+<p>FerryDodger (« l’application ») est une application de planification nautique. La présente politique
+décrit quelles données l’application traite et de quelle manière. Principe fondamental :
+<strong>l’application ne dispose pas de son propre serveur et ne possède ni ne collecte aucune donnée personnelle sur nos systèmes</strong>.
+Toutes les données que vous créez restent sur votre appareil.</p>
+
+<h2>1. Données enregistrées sur l’appareil</h2>
+
+<p>Les routes, waypoints, mouillages, paramètres et cartes téléchargées pour une utilisation hors ligne
+sont enregistrés exclusivement dans le stockage local de votre appareil (IndexedDB).
+Ils ne nous sont pas transmis, ni à aucun tiers. Vous pouvez les exporter ou les supprimer à tout
+moment depuis les Paramètres de l’application. Lorsque vous désinstallez l’application, ces données sont supprimées.</p>
+
+<h2>2. Position (GPS)</h2>
+
+<p>Lorsque vous lancez le <strong>mode LIVE</strong>, l’application accède à la position de
+l’appareil, y compris en arrière-plan, au moyen d’un service de premier plan avec notification
+permanente, afin de l’afficher sur la carte, de calculer la progression le long de la route et de
+vous avertir lorsque vous approchez d’un croisement avec les routes de ferries.</p>
+
+<p><strong>Votre position GPS ne quitte pas l’appareil</strong> : elle n’est envoyée
+ni à nous ni à des tiers, elle n’est pas stockée de manière permanente et elle n’est pas partagée.
+Elle est utilisée uniquement en temps réel, sur le téléphone. Vous pouvez interrompre le suivi à
+tout moment avec le bouton STOP.</p>
+
+<h2>3. Services tiers contactés</h2>
+
+<p>Pour fournir ses fonctionnalités, l’application interroge les services publics suivants. Elle reçoit des données ;
+elle n’envoie pas de données personnelles identifiables :</p>
+
+<ul>
+<li><strong>Open-Meteo</strong> prévisions météorologiques — reçoit les coordonnées des
+waypoints de la route ou du mouillage à analyser.</li>
+<li><strong>OpenStreetMap / Overpass</strong> routes de ferries et tuiles cartographiques
+— reçoit la zone géographique de la route.</li>
+<li><strong>Nominatim</strong> recherche de lieux — reçoit le texte que vous saisissez dans la recherche.</li>
+<li><strong>OpenRouter</strong> commentaire IA, <em>optionnel</em> — contacté
+<u>uniquement si</u> vous saisissez volontairement votre clé API dans les Paramètres.
+Dans ce cas, il reçoit les données météorologiques textuelles de la route afin de générer un commentaire.
+La clé reste enregistrée uniquement sur votre appareil.</li>
+</ul>
+
+<p>Aucun de ces services ne reçoit votre position GPS en temps réel. Chaque service
+traite les données conformément à sa propre politique de confidentialité.</p>
+
+<h2>4. Données que nous ne traitons PAS</h2>
+
+<p>L’application ne nécessite aucune inscription, n’utilise pas de comptes, ne contient pas de publicité,
+n’utilise pas d’outils d’analyse ou de suivi, et n’accède pas aux contacts, aux photos ni au microphone.</p>
+
+<h2>5. Mineurs</h2>
+
+<p>L’application ne s’adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment leurs données.</p>
+
+<h2>6. Modifications</h2>
+
+<p>Toute modification de la présente politique sera publiée sur cette page avec la mise à jour de la date indiquée en haut.</p>
+
+<h2>7. Contact</h2>
+
+<p>Pour toute question concernant cette politique : <code>info@boomlab.it</code></p>
+
+</body>
+</html>
